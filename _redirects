@@ -1,0 +1,3 @@
+# Removed demo page: a redirect wins over any copy still cached by Cloudflare
+/privacy-demo / 302
+/privacy-demo/* / 302
