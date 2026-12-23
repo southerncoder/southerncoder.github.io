@@ -1,3 +1,6 @@
 # Removed demo page: a redirect wins over any copy still cached by Cloudflare
 /privacy-demo / 302
 /privacy-demo/* / 302
+# The old writing page is now the blog
+/writing /blog/ 301
+/writing/ /blog/ 301

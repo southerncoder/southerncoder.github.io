@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>SouthernCoding.dev</title>
+    <link>https://southerncoding.dev/blog/</link>
+    <atom:link href="https://southerncoding.dev/rss.xml" rel="self" type="application/rss+xml" />
+    <description>Essays, tutorials, and notes on software engineering, systems design, and technical leadership.</description>
+    <language>en-us</language>
+    <item>
+      <title>Coding AI Agents in TypeScript: Lesson 1 (Sessions 1–4)</title>
+      <link>https://southerncoding.dev/blog/coding-ai-agents-in-typescript/learning-ai-agents-lesson-1/</link>
+      <guid>https://southerncoding.dev/blog/coding-ai-agents-in-typescript/learning-ai-agents-lesson-1/</guid>
+      <pubDate>Sun, 21 Dec 2025 00:00:00 GMT</pubDate>
+      <description>Build a minimal TypeScript CLI agent loop from scratch: env config, pluggable LLM provider, SSE token streaming, interactive chat, and deterministic tests with a local mock server.</description>
+    </item>
+    <item>
+      <title>Coding AI Agents in TypeScript: Lesson 1 (Sessions 5–6) — Local Providers</title>
+      <link>https://southerncoding.dev/blog/coding-ai-agents-in-typescript/learning-ai-agents-lesson-1-local-providers/</link>
+      <guid>https://southerncoding.dev/blog/coding-ai-agents-in-typescript/learning-ai-agents-lesson-1-local-providers/</guid>
+      <pubDate>Sun, 21 Dec 2025 00:00:00 GMT</pubDate>
+      <description>A step-by-step guide to running your agent locally with Ollama (native JSONL streaming) and LM Studio (OpenAI-compatible streaming), plus deterministic tests for both providers.</description>
+    </item>
+  </channel>
+</rss>
