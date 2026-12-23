@@ -1,0 +1,1 @@
+import{a as e}from"./ocean-scene.COy_COGt.js";var t=document.querySelector(`.ocean-canvas`),n=document.querySelector(`.hero-image`);t&&n&&e(t,n);
