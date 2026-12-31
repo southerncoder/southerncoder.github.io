@@ -17,11 +17,11 @@ This repository carries the public half of the site. The home page, the about an
 | `/rss.xml` | Feed of new posts |
 | `/sitemap.xml` | Every canonical URL on the domain |
 
-Article addresses are kept here so that older links still resolve, and each one sends the reader to the live article on the domain. Every page carries a canonical link pointing at southerncoding.dev, so the two copies do not compete with each other in search results.
+Article addresses are kept here so that older links still resolve. Every page carries a canonical link pointing at southerncoding.dev, so the two copies do not compete with each other in search results.
 
 ## How the mirror is built
 
-The mirror is generated. Nothing in this repository is edited by hand, apart from this README and the license files.
+The mirror is generated. Nothing in this repository is edited by hand, apart from this README, the license files and the two community files.
 
 ```bash
 pnpm install                                           # workspace dependencies
@@ -47,4 +47,4 @@ The site's HTML, CSS, JavaScript, images and fonts in this repository are releas
 
 The written content, meaning the posts and the pages, is licensed under [Creative Commons Attribution 4.0](LICENSE-CONTENT.md). Attribute SouthernCoder and link to https://southerncoding.dev.
 
-The fonts are third-party and keep their own licenses, published next to them in `fonts/`.
+The fonts are third-party and keep their own licenses.
